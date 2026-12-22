@@ -15,8 +15,11 @@ fleet uses Telperion to seal its own gate evidence. Two rules keep that from goi
    the same scenario yields identical ids, statuses and history. Never regenerate the golden to make
    a change pass.
 3. **Standard library only.** No runtime dependencies.
-4. **Releases come from CI** via PyPI Trusted Publishing (signed provenance), never from a laptop.
-   The 0.0.1 placeholder is the only exception.
+4. **Releases come from CI, and a human approves each one.** A `v*` tag (only Elsh22 may create
+   one) starts `publish.yml`. It checks that the tag matches the pyproject version, runs the tests, and
+   builds. The publish job then waits on the `pypi` environment until Elsh22 approves, and uploads via
+   PyPI Trusted Publishing (no stored token, signed provenance). Nothing ships without a human, the
+   same rule as fleet. The 0.0.1 placeholder is the only release made outside this path.
 
 ## Versions
 
