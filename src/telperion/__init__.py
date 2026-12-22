@@ -10,4 +10,4 @@ from telperion.schema import (  # noqa: F401
 from telperion.reports import GateReport, ReportSigner, SignedReport, runner_config_hash  # noqa: F401
 from telperion.api import TruthStore, TruthsError, ForgedEvidenceError, UnpinnedRunnerError  # noqa: F401
 
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"

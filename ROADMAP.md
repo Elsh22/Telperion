@@ -60,4 +60,4 @@ Layout at L1 (Seed), one lane:
 - **M3:** API docs for record, get, facts_at, mark_stale, reverify, history.
 - **M4 (in fleet):** depend on `telperion==0.1.*`, keep a `truths` re-export shim for one version,
   then drop it.
-- **Release 0.1.0:** tag `v0.1.0`; the publish workflow uploads it.
+- **Release 0.1.0 (cut 2026-12-21).**
