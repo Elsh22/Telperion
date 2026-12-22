@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "telperion"
+version = "0.1.0.dev0"
+description = "Gate-verified facts about a codebase: a typed, append-only ontology with sealed evidence."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Hussein Elshowaya" }]
+dependencies = []          # standard library only, on purpose
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Source = "https://github.com/Elsh22/Telperion"
+Roadmap = "https://github.com/Elsh22/Telperion/blob/main/ROADMAP.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/telperion"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
