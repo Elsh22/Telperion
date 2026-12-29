@@ -1,0 +1,11 @@
+id = "readme-errors"
+title = "Document the errors Telperion raises"
+goal = """
+Add a `## Errors` section to README.md, just before the line that starts with "Status:".
+Give each of these exceptions one bullet that says when it is raised: TruthsError, ForgedEvidenceError,
+UnpinnedRunnerError, ReportError. Read src/telperion/api.py and src/telperion/reports.py to get this right.
+Say which ones are subclasses of TruthsError and that ReportError is a ValueError. Change nothing else.
+"""
+scope = ["README.md"]
+acceptance = ["accept_errors.py"]
+asset = "claude"

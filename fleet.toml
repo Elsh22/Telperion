@@ -1,0 +1,21 @@
+[fleet]
+version = 1
+
+[repo]
+target_ref = "refs/heads/main"
+
+[policy]
+autonomy = "L0"
+
+[gates.pytest]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[assets.claude]
+vendor = "anthropic"
+kind = "cli"
+egress_hosts = ["api.anthropic.com"]
+
+[assets.claude.models]
+build = "sonnet"
+strong = "opus"
