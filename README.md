@@ -24,5 +24,12 @@ store.mark_stale(["src/a.py"], "c2")            # then reverify() with the same 
 
     python3 -m unittest discover -s tests -t .      # or: pytest
 
+## Errors
+
+- `TruthsError`: base class for Telperion's store errors. Raised directly when a fact id is not found (for example, in a lookup by id).
+- `ForgedEvidenceError`: a subclass of `TruthsError`. Raised by `record()` when it is given something that is not a `SignedReport`, or when the report's seal does not verify against the gate key.
+- `UnpinnedRunnerError`: a subclass of `TruthsError`. Raised by `record()` when a test gate ran with a runner config that fleet didn't pin.
+- `ReportError`: a `ValueError` (not a `TruthsError`). Raised when a gate report is invalid (missing gate, repo or commit, an unpinned test runner config, a disallowed sandbox, or an obligation the gate kind cannot assert), and when `reverify` is given a report for a different gate or repo.
+
 Status: pre-alpha. See [ROADMAP.md](ROADMAP.md). The name is reserved on PyPI (0.0.1 placeholder);
 0.1.0 is the first real release.
